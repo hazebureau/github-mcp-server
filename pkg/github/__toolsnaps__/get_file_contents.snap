@@ -4,7 +4,7 @@
     "readOnlyHint": true,
     "title": "Get file or directory contents"
   },
-  "description": "Get the contents of a file or directory from a GitHub repository",
+  "description": "List a GitHub directory, get file metadata, or retrieve a file as an MCP resource when a resource is needed. If you only need to read a known UTF-8 text file, use get_file_text instead.",
   "inputSchema": {
     "properties": {
       "fields": {

@@ -4,7 +4,7 @@
     "readOnlyHint": true,
     "title": "Get text file contents"
   },
-  "description": "Get a UTF-8 text file from a GitHub repository as MCP text content. Binary, invalid UTF-8, and files 1 MiB or larger are rejected.",
+  "description": "Prefer this tool when you only need to read a known UTF-8 text file from GitHub, such as source code, a README, or configuration. Returns the text directly as MCP text content without creating a file resource. Use get_file_contents for directory listings or when file metadata or a file resource is needed. Binary, invalid UTF-8, and files 1 MiB or larger are rejected.",
   "inputSchema": {
     "properties": {
       "owner": {

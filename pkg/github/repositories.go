@@ -990,7 +990,7 @@ func GetFileContents(t translations.TranslationHelperFunc) inventory.ServerTool 
 		ToolsetMetadataRepos,
 		mcp.Tool{
 			Name:        "get_file_contents",
-			Description: t("TOOL_GET_FILE_CONTENTS_DESCRIPTION", "Get the contents of a file or directory from a GitHub repository"),
+			Description: t("TOOL_GET_FILE_CONTENTS_DESCRIPTION", "List a GitHub directory, get file metadata, or retrieve a file as an MCP resource when a resource is needed. If you only need to read a known UTF-8 text file, use get_file_text instead."),
 			Annotations: &mcp.ToolAnnotations{
 				Title:        t("TOOL_GET_FILE_CONTENTS_USER_TITLE", "Get file or directory contents"),
 				ReadOnlyHint: true,
@@ -1206,7 +1206,7 @@ func GetFileText(t translations.TranslationHelperFunc) inventory.ServerTool {
 		ToolsetMetadataRepos,
 		mcp.Tool{
 			Name:        "get_file_text",
-			Description: t("TOOL_GET_FILE_TEXT_DESCRIPTION", "Get a UTF-8 text file from a GitHub repository as MCP text content. Binary, invalid UTF-8, and files 1 MiB or larger are rejected."),
+			Description: t("TOOL_GET_FILE_TEXT_DESCRIPTION", "Prefer this tool when you only need to read a known UTF-8 text file from GitHub, such as source code, a README, or configuration. Returns the text directly as MCP text content without creating a file resource. Use get_file_contents for directory listings or when file metadata or a file resource is needed. Binary, invalid UTF-8, and files 1 MiB or larger are rejected."),
 			Annotations: &mcp.ToolAnnotations{
 				Title:        t("TOOL_GET_FILE_TEXT_USER_TITLE", "Get text file contents"),
 				ReadOnlyHint: true,
